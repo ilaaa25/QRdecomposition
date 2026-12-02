@@ -58,15 +58,8 @@ QR_Decomposition(a)
 
 ## Output
 ```
-The Q Matrix is
- [[ 0.70710678  0.40824829 -0.57735027]
- [ 0.70710678 -0.40824829  0.57735027]
- [ 0.          0.81649658  0.57735027]]
-The R Matrix is
- [[1.41421356 0.70710678 0.70710678]
- [0.         1.22474487 0.40824829]
- [0.         0.         1.15470054]]
-```
+<img width="1258" height="856" alt="image" src="https://github.com/user-attachments/assets/9b48424a-6b31-4ce2-9fc7-1ac8c6ed3679" />
+'''
 
 ## Result
 Thus the QR decomposition algorithm using the Gram-Schmidt process is written and verified the result.
